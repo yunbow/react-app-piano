@@ -1,0 +1,62 @@
+.key {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 10px;
+  user-select: none;
+}
+
+.key span {
+  font-weight: bold;
+  color: var(--color-muted-foreground);
+  pointer-events: none;
+}
+
+.white {
+  width: calc(100% / 10);
+  height: 100%;
+  background: linear-gradient(to bottom, var(--color-card) 0%, var(--color-secondary) 100%);
+  border-radius: 0 0 var(--radius) var(--radius);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  z-index: 1;
+}
+
+.black {
+  position: absolute;
+  width: calc((100% / 10) * 0.7);
+  height: 60%;
+  background: linear-gradient(to bottom, var(--color-sidebar-foreground) 0%, var(--color-foreground) 100%);
+  border-radius: 0 0 var(--radius) var(--radius);
+  z-index: 2;
+  box-shadow: var(--shadow-md);
+}
+
+.black span {
+  color: var(--color-muted);
+}
+
+/* Black key positioning */
+.blackKey1 { left: calc((100% / 10) * 0.65); }
+.blackKey2 { left: calc((100% / 10) * 1.65); }
+.blackKey3 { left: calc((100% / 10) * 3.65); }
+.blackKey4 { left: calc((100% / 10) * 4.65); }
+.blackKey5 { left: calc((100% / 10) * 5.65); }
+.blackKey6 { left: calc((100% / 10) * 7.65); }
+.blackKey7 { left: calc((100% / 10) * 8.65); }
+
+.key.active {
+  box-shadow: none;
+}
+
+.white.active {
+  background: linear-gradient(to bottom, var(--color-secondary) 0%, var(--color-muted) 100%);
+  transform: translateY(5px);
+}
+
+.black.active {
+  background: linear-gradient(to bottom, var(--color-foreground) 0%, var(--color-sidebar-foreground) 100%);
+  transform: translateY(5px);
+}

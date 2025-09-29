@@ -1,0 +1,5 @@
+.label {
+  margin-right: 10px;
+  font-weight: bold;
+  color: var(--color-muted-foreground);
+}

@@ -1,0 +1,23 @@
+.piano {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.pianoKeys {
+  display: flex;
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 240px;
+}
+
+@media (max-width: 768px) {
+  .pianoKeys {
+    height: 180px;
+  }
+
+  .pianoKeys :global(.key span) {
+    font-size: 0.8rem;
+  }
+}
